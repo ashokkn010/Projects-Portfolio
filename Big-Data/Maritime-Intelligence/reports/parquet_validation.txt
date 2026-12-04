@@ -1,0 +1,37 @@
+========== AIS PARQUET VALIDATION ==========
+AIS records: 7166906
+
+AIS SCHEMA:
+
+AIS NULL VALUES:
+MMSI: 0
+BaseDateTime: 0
+LAT: 0
+LON: 0
+SOG: 0
+COG: 2
+
+AIS DATA QUALITY:
+Invalid coordinates: 0
+Negative speed records: 0
+Invalid course records: 0
+Repeated MMSI-timestamp groups: 424
+
+AIS DATE RANGE:
+
+========== PORT PARQUET VALIDATION ==========
+Port records: 480
+
+PORT SCHEMA:
+
+PORT NULL VALUES:
+Country: 0
+Port Name: 0
+UN Code: 88
+
+PORT ACTIVITY SUMMARY:
+
+========== FINAL VALIDATION SUMMARY ==========
+AIS records validated: 7166906
+Port records validated: 480
+RECORD COUNT VALIDATION: PASSED

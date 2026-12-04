@@ -1,0 +1,115 @@
+
+========== PORT ACTIVITY SUMMARY ==========
+Total records: 480
+Schema:
+root
+ |-- Country: string (nullable = true)
+ |-- Port Name: string (nullable = true)
+ |-- UN Code: string (nullable = true)
+ |-- Type: string (nullable = true)
+ |-- Area Global: string (nullable = true)
+ |-- Vessels_In_Port: double (nullable = true)
+ |-- Recent_Arrivals: double (nullable = true)
+ |-- Recent_Departures: double (nullable = true)
+ |-- Expected_Arrivals: double (nullable = true)
+ |-- Total_Recent_Movements: double (nullable = true)
+ |-- Net_Recent_Activity: double (nullable = true)
+ |-- Estimated_Port_Pressure: double (nullable = true)
+
+Sample records:
+Row(Country='China', Port Name='SHANGHAI', UN Code='CNSHG', Type='Port', Area Global='Central China', Vessels_In_Port=2420.0, Recent_Arrivals=1626.0, Recent_Departures=1376.0, Expected_Arrivals=644.0, Total_Recent_Movements=3002.0, Net_Recent_Activity=250.0, Estimated_Port_Pressure=3064.0)
+Row(Country='China', Port Name='NANTONG', UN Code='CNNTG', Type='Port', Area Global='Central China', Vessels_In_Port=1572.0, Recent_Arrivals=1287.0, Recent_Departures=1173.0, Expected_Arrivals=234.0, Total_Recent_Movements=2460.0, Net_Recent_Activity=114.0, Estimated_Port_Pressure=1806.0)
+Row(Country='China', Port Name='CJK', UN Code='CNCJK', Type='Anchorage', Area Global='Central China', Vessels_In_Port=1529.0, Recent_Arrivals=370.0, Recent_Departures=343.0, Expected_Arrivals=310.0, Total_Recent_Movements=713.0, Net_Recent_Activity=27.0, Estimated_Port_Pressure=1839.0)
+Row(Country='China', Port Name='NANJING', UN Code='CNNKG', Type='Port', Area Global='Central China', Vessels_In_Port=1414.0, Recent_Arrivals=1060.0, Recent_Departures=667.0, Expected_Arrivals=203.0, Total_Recent_Movements=1727.0, Net_Recent_Activity=393.0, Estimated_Port_Pressure=1617.0)
+Row(Country='China', Port Name='JIANGYIN', UN Code='CNJIA', Type='Port', Area Global='Central China', Vessels_In_Port=1112.0, Recent_Arrivals=1070.0, Recent_Departures=1076.0, Expected_Arrivals=166.0, Total_Recent_Movements=2146.0, Net_Recent_Activity=-6.0, Estimated_Port_Pressure=1278.0)
+Row(Country='Singapore', Port Name='SINGAPORE', UN Code='SGSIN', Type='Port', Area Global='Indonesia', Vessels_In_Port=1109.0, Recent_Arrivals=1748.0, Recent_Departures=1682.0, Expected_Arrivals=1205.0, Total_Recent_Movements=3430.0, Net_Recent_Activity=66.0, Estimated_Port_Pressure=2314.0)
+Row(Country='China', Port Name='ZHANGJIAGANG', UN Code='CNZJG', Type='Port', Area Global='Central China', Vessels_In_Port=1094.0, Recent_Arrivals=608.0, Recent_Departures=653.0, Expected_Arrivals=120.0, Total_Recent_Movements=1261.0, Net_Recent_Activity=-45.0, Estimated_Port_Pressure=1214.0)
+Row(Country='China', Port Name='ZHOUSHAN', UN Code='CNZOS', Type='Port', Area Global='Central China', Vessels_In_Port=1064.0, Recent_Arrivals=839.0, Recent_Departures=791.0, Expected_Arrivals=463.0, Total_Recent_Movements=1630.0, Net_Recent_Activity=48.0, Estimated_Port_Pressure=1527.0)
+Row(Country='China', Port Name='YANGZHOU', UN Code='CNYZH', Type='Port', Area Global='Central China', Vessels_In_Port=945.0, Recent_Arrivals=786.0, Recent_Departures=654.0, Expected_Arrivals=47.0, Total_Recent_Movements=1440.0, Net_Recent_Activity=132.0, Estimated_Port_Pressure=992.0)
+Row(Country='China', Port Name='TIANJIN', UN Code='CNTXG', Type='Port', Area Global='North China', Vessels_In_Port=868.0, Recent_Arrivals=428.0, Recent_Departures=409.0, Expected_Arrivals=225.0, Total_Recent_Movements=837.0, Net_Recent_Activity=19.0, Estimated_Port_Pressure=1093.0)
+Row(Country='China', Port Name='JINZHOU ANCH', UN Code=None, Type='Anchorage', Area Global='North China', Vessels_In_Port=863.0, Recent_Arrivals=292.0, Recent_Departures=192.0, Expected_Arrivals=5.0, Total_Recent_Movements=484.0, Net_Recent_Activity=100.0, Estimated_Port_Pressure=868.0)
+Row(Country='Hong Kong', Port Name='HONG KONG', UN Code='HKHKG', Type='Port', Area Global='South China', Vessels_In_Port=833.0, Recent_Arrivals=753.0, Recent_Departures=766.0, Expected_Arrivals=202.0, Total_Recent_Movements=1519.0, Net_Recent_Activity=-13.0, Estimated_Port_Pressure=1035.0)
+Row(Country='Netherlands', Port Name='AMSTERDAM', UN Code='NLAMS', Type='Port', Area Global='UK Coast & Atlantic', Vessels_In_Port=767.0, Recent_Arrivals=228.0, Recent_Departures=179.0, Expected_Arrivals=131.0, Total_Recent_Movements=407.0, Net_Recent_Activity=49.0, Estimated_Port_Pressure=898.0)
+Row(Country='China', Port Name='LANSHAN', UN Code='CNLSN', Type='Port', Area Global='North China', Vessels_In_Port=731.0, Recent_Arrivals=641.0, Recent_Departures=472.0, Expected_Arrivals=80.0, Total_Recent_Movements=1113.0, Net_Recent_Activity=169.0, Estimated_Port_Pressure=811.0)
+Row(Country='China', Port Name='JINGJIANG', UN Code='CNTSI', Type='Port', Area Global='Central China', Vessels_In_Port=716.0, Recent_Arrivals=843.0, Recent_Departures=679.0, Expected_Arrivals=62.0, Total_Recent_Movements=1522.0, Net_Recent_Activity=164.0, Estimated_Port_Pressure=778.0)
+
+========== COUNTRY ACTIVITY SUMMARY ==========
+Total records: 72
+Schema:
+root
+ |-- Country: string (nullable = true)
+ |-- Total_Ports: long (nullable = true)
+ |-- Total_Vessels_In_Port: double (nullable = true)
+ |-- Total_Arrivals: double (nullable = true)
+ |-- Total_Departures: double (nullable = true)
+ |-- Total_Expected_Arrivals: double (nullable = true)
+
+Sample records:
+Row(Country='China', Total_Ports=122, Total_Vessels_In_Port=34418.0, Total_Arrivals=26714.0, Total_Departures=24036.0, Total_Expected_Arrivals=7534.0)
+Row(Country='USA', Total_Ports=45, Total_Vessels_In_Port=5853.0, Total_Arrivals=2390.0, Total_Departures=2069.0, Total_Expected_Arrivals=989.0)
+Row(Country='Netherlands', Total_Ports=38, Total_Vessels_In_Port=4423.0, Total_Arrivals=3119.0, Total_Departures=2877.0, Total_Expected_Arrivals=749.0)
+Row(Country='Korea', Total_Ports=15, Total_Vessels_In_Port=2266.0, Total_Arrivals=2031.0, Total_Departures=1942.0, Total_Expected_Arrivals=1090.0)
+Row(Country='Germany', Total_Ports=16, Total_Vessels_In_Port=1678.0, Total_Arrivals=854.0, Total_Departures=709.0, Total_Expected_Arrivals=253.0)
+Row(Country='Singapore', Total_Ports=2, Total_Vessels_In_Port=1625.0, Total_Arrivals=2972.0, Total_Departures=2953.0, Total_Expected_Arrivals=1276.0)
+Row(Country='Turkey', Total_Ports=11, Total_Vessels_In_Port=1577.0, Total_Arrivals=1216.0, Total_Departures=1115.0, Total_Expected_Arrivals=199.0)
+Row(Country='Spain', Total_Ports=13, Total_Vessels_In_Port=1430.0, Total_Arrivals=955.0, Total_Departures=952.0, Total_Expected_Arrivals=442.0)
+Row(Country='United Kingdom', Total_Ports=16, Total_Vessels_In_Port=1336.0, Total_Arrivals=1069.0, Total_Departures=875.0, Total_Expected_Arrivals=78.0)
+Row(Country='Belgium', Total_Ports=6, Total_Vessels_In_Port=1220.0, Total_Arrivals=505.0, Total_Departures=467.0, Total_Expected_Arrivals=278.0)
+Row(Country='Russia', Total_Ports=12, Total_Vessels_In_Port=1172.0, Total_Arrivals=399.0, Total_Departures=350.0, Total_Expected_Arrivals=444.0)
+Row(Country='Indonesia', Total_Ports=8, Total_Vessels_In_Port=1042.0, Total_Arrivals=592.0, Total_Departures=526.0, Total_Expected_Arrivals=268.0)
+Row(Country='United Arab Emirates', Total_Ports=10, Total_Vessels_In_Port=1033.0, Total_Arrivals=622.0, Total_Departures=626.0, Total_Expected_Arrivals=360.0)
+Row(Country='Australia', Total_Ports=13, Total_Vessels_In_Port=1029.0, Total_Arrivals=711.0, Total_Departures=671.0, Total_Expected_Arrivals=316.0)
+Row(Country='France', Total_Ports=11, Total_Vessels_In_Port=950.0, Total_Arrivals=607.0, Total_Departures=397.0, Total_Expected_Arrivals=132.0)
+
+========== PORT TYPE SUMMARY ==========
+Total records: 4
+Schema:
+root
+ |-- Type: string (nullable = true)
+ |-- Total_Port_Records: long (nullable = true)
+ |-- Total_Vessels_In_Port: double (nullable = true)
+ |-- Total_Arrivals: double (nullable = true)
+ |-- Total_Departures: double (nullable = true)
+
+Sample records:
+Row(Type='Port', Total_Port_Records=391, Total_Vessels_In_Port=61383.0, Total_Arrivals=42238.0, Total_Departures=38200.0)
+Row(Type='Anchorage', Total_Port_Records=66, Total_Vessels_In_Port=10199.0, Total_Arrivals=8444.0, Total_Departures=8176.0)
+Row(Type='Marina', Total_Port_Records=18, Total_Vessels_In_Port=1241.0, Total_Arrivals=645.0, Total_Departures=407.0)
+Row(Type='Canal', Total_Port_Records=5, Total_Vessels_In_Port=767.0, Total_Arrivals=831.0, Total_Departures=728.0)
+
+========== BUSIEST PORTS ==========
+Total records: 20
+Schema:
+root
+ |-- Country: string (nullable = true)
+ |-- Port Name: string (nullable = true)
+ |-- UN Code: string (nullable = true)
+ |-- Type: string (nullable = true)
+ |-- Area Global: string (nullable = true)
+ |-- Vessels_In_Port: double (nullable = true)
+ |-- Recent_Arrivals: double (nullable = true)
+ |-- Recent_Departures: double (nullable = true)
+ |-- Expected_Arrivals: double (nullable = true)
+ |-- Total_Recent_Movements: double (nullable = true)
+ |-- Net_Recent_Activity: double (nullable = true)
+ |-- Estimated_Port_Pressure: double (nullable = true)
+
+Sample records:
+Row(Country='China', Port Name='SHANGHAI', UN Code='CNSHG', Type='Port', Area Global='Central China', Vessels_In_Port=2420.0, Recent_Arrivals=1626.0, Recent_Departures=1376.0, Expected_Arrivals=644.0, Total_Recent_Movements=3002.0, Net_Recent_Activity=250.0, Estimated_Port_Pressure=3064.0)
+Row(Country='Singapore', Port Name='SINGAPORE', UN Code='SGSIN', Type='Port', Area Global='Indonesia', Vessels_In_Port=1109.0, Recent_Arrivals=1748.0, Recent_Departures=1682.0, Expected_Arrivals=1205.0, Total_Recent_Movements=3430.0, Net_Recent_Activity=66.0, Estimated_Port_Pressure=2314.0)
+Row(Country='China', Port Name='CJK', UN Code='CNCJK', Type='Anchorage', Area Global='Central China', Vessels_In_Port=1529.0, Recent_Arrivals=370.0, Recent_Departures=343.0, Expected_Arrivals=310.0, Total_Recent_Movements=713.0, Net_Recent_Activity=27.0, Estimated_Port_Pressure=1839.0)
+Row(Country='China', Port Name='NANTONG', UN Code='CNNTG', Type='Port', Area Global='Central China', Vessels_In_Port=1572.0, Recent_Arrivals=1287.0, Recent_Departures=1173.0, Expected_Arrivals=234.0, Total_Recent_Movements=2460.0, Net_Recent_Activity=114.0, Estimated_Port_Pressure=1806.0)
+Row(Country='China', Port Name='NANJING', UN Code='CNNKG', Type='Port', Area Global='Central China', Vessels_In_Port=1414.0, Recent_Arrivals=1060.0, Recent_Departures=667.0, Expected_Arrivals=203.0, Total_Recent_Movements=1727.0, Net_Recent_Activity=393.0, Estimated_Port_Pressure=1617.0)
+Row(Country='China', Port Name='ZHOUSHAN', UN Code='CNZOS', Type='Port', Area Global='Central China', Vessels_In_Port=1064.0, Recent_Arrivals=839.0, Recent_Departures=791.0, Expected_Arrivals=463.0, Total_Recent_Movements=1630.0, Net_Recent_Activity=48.0, Estimated_Port_Pressure=1527.0)
+Row(Country='China', Port Name='JIANGYIN', UN Code='CNJIA', Type='Port', Area Global='Central China', Vessels_In_Port=1112.0, Recent_Arrivals=1070.0, Recent_Departures=1076.0, Expected_Arrivals=166.0, Total_Recent_Movements=2146.0, Net_Recent_Activity=-6.0, Estimated_Port_Pressure=1278.0)
+Row(Country='China', Port Name='ZHANGJIAGANG', UN Code='CNZJG', Type='Port', Area Global='Central China', Vessels_In_Port=1094.0, Recent_Arrivals=608.0, Recent_Departures=653.0, Expected_Arrivals=120.0, Total_Recent_Movements=1261.0, Net_Recent_Activity=-45.0, Estimated_Port_Pressure=1214.0)
+Row(Country='China', Port Name='TIANJIN', UN Code='CNTXG', Type='Port', Area Global='North China', Vessels_In_Port=868.0, Recent_Arrivals=428.0, Recent_Departures=409.0, Expected_Arrivals=225.0, Total_Recent_Movements=837.0, Net_Recent_Activity=19.0, Estimated_Port_Pressure=1093.0)
+Row(Country='Hong Kong', Port Name='HONG KONG', UN Code='HKHKG', Type='Port', Area Global='South China', Vessels_In_Port=833.0, Recent_Arrivals=753.0, Recent_Departures=766.0, Expected_Arrivals=202.0, Total_Recent_Movements=1519.0, Net_Recent_Activity=-13.0, Estimated_Port_Pressure=1035.0)
+Row(Country='China', Port Name='YANGZHOU', UN Code='CNYZH', Type='Port', Area Global='Central China', Vessels_In_Port=945.0, Recent_Arrivals=786.0, Recent_Departures=654.0, Expected_Arrivals=47.0, Total_Recent_Movements=1440.0, Net_Recent_Activity=132.0, Estimated_Port_Pressure=992.0)
+Row(Country='China', Port Name='NINGBO', UN Code='CNNBG', Type='Port', Area Global='Central China', Vessels_In_Port=534.0, Recent_Arrivals=576.0, Recent_Departures=480.0, Expected_Arrivals=366.0, Total_Recent_Movements=1056.0, Net_Recent_Activity=96.0, Estimated_Port_Pressure=900.0)
+Row(Country='Netherlands', Port Name='AMSTERDAM', UN Code='NLAMS', Type='Port', Area Global='UK Coast & Atlantic', Vessels_In_Port=767.0, Recent_Arrivals=228.0, Recent_Departures=179.0, Expected_Arrivals=131.0, Total_Recent_Movements=407.0, Net_Recent_Activity=49.0, Estimated_Port_Pressure=898.0)
+Row(Country='Belgium', Port Name='ANTWERP', UN Code='BEANR', Type='Port', Area Global='UK Coast & Atlantic', Vessels_In_Port=686.0, Recent_Arrivals=247.0, Recent_Departures=211.0, Expected_Arrivals=187.0, Total_Recent_Movements=458.0, Net_Recent_Activity=36.0, Estimated_Port_Pressure=873.0)
+Row(Country='China', Port Name='JINZHOU ANCH', UN Code=None, Type='Anchorage', Area Global='North China', Vessels_In_Port=863.0, Recent_Arrivals=292.0, Recent_Departures=192.0, Expected_Arrivals=5.0, Total_Recent_Movements=484.0, Net_Recent_Activity=100.0, Estimated_Port_Pressure=868.0)
+
+========== FINAL VALIDATION ==========
+ALL FOUR PORT ANALYTICS DATASETS VALIDATED SUCCESSFULLY!

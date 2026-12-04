@@ -1,0 +1,99 @@
+
+========== ROUTE SEGMENTS ==========
+Total records: 7150454
+Schema:
+root
+ |-- MMSI: string (nullable = true)
+ |-- Segment_Start_Time: timestamp (nullable = true)
+ |-- Segment_End_Time: timestamp (nullable = true)
+ |-- Start_LAT: double (nullable = true)
+ |-- Start_LON: double (nullable = true)
+ |-- End_LAT: double (nullable = true)
+ |-- End_LON: double (nullable = true)
+ |-- Elapsed_Seconds: long (nullable = true)
+ |-- Distance_KM: double (nullable = true)
+ |-- Calculated_Speed_Knots: double (nullable = true)
+ |-- Is_Speed_Outlier: integer (nullable = true)
+ |-- Valid_Distance_KM: double (nullable = true)
+ |-- Valid_Elapsed_Seconds: long (nullable = true)
+
+Row(MMSI='122292919', Segment_Start_Time=datetime.datetime(2022, 3, 31, 1, 43, 30), Segment_End_Time=datetime.datetime(2022, 3, 31, 1, 44, 40), Start_LAT=32.70989, Start_LON=-117.23447, End_LAT=32.70988, End_LON=-117.23448, Elapsed_Seconds=70, Distance_KM=0.0014532047566259384, Calculated_Speed_Knots=0.040354343750797425, Is_Speed_Outlier=0, Valid_Distance_KM=0.0014532047566259384, Valid_Elapsed_Seconds=70)
+Row(MMSI='122292919', Segment_Start_Time=datetime.datetime(2022, 3, 31, 1, 44, 40), Segment_End_Time=datetime.datetime(2022, 3, 31, 1, 45, 50), Start_LAT=32.70988, Start_LON=-117.23448, End_LAT=32.70987, End_LON=-117.2345, Elapsed_Seconds=70, Distance_KM=0.0021766771702622246, Calculated_Speed_Knots=0.0604445989890775, Is_Speed_Outlier=0, Valid_Distance_KM=0.0021766771702622246, Valid_Elapsed_Seconds=70)
+Row(MMSI='122292919', Segment_Start_Time=datetime.datetime(2022, 3, 31, 1, 45, 50), Segment_End_Time=datetime.datetime(2022, 3, 31, 1, 47, 1), Start_LAT=32.70987, Start_LON=-117.2345, End_LAT=32.70988, End_LON=-117.23449, Elapsed_Seconds=71, Distance_KM=0.001453204821531296, Calculated_Speed_Knots=0.03978597448903861, Is_Speed_Outlier=0, Valid_Distance_KM=0.001453204821531296, Valid_Elapsed_Seconds=71)
+Row(MMSI='122292919', Segment_Start_Time=datetime.datetime(2022, 3, 31, 1, 47, 1), Segment_End_Time=datetime.datetime(2022, 3, 31, 1, 48, 9), Start_LAT=32.70988, Start_LON=-117.23449, End_LAT=32.7099, End_LON=-117.23448, Elapsed_Seconds=68, Distance_KM=0.002412695064652162, Calculated_Speed_Knots=0.06896917666709902, Is_Speed_Outlier=0, Valid_Distance_KM=0.002412695064652162, Valid_Elapsed_Seconds=68)
+Row(MMSI='122292919', Segment_Start_Time=datetime.datetime(2022, 3, 31, 1, 48, 9), Segment_End_Time=datetime.datetime(2022, 3, 31, 1, 49, 20), Start_LAT=32.7099, Start_LON=-117.23448, End_LAT=32.70988, End_LON=-117.23449, Elapsed_Seconds=71, Distance_KM=0.002412695064652162, Calculated_Speed_Knots=0.06605498610370047, Is_Speed_Outlier=0, Valid_Distance_KM=0.002412695064652162, Valid_Elapsed_Seconds=71)
+Row(MMSI='122292919', Segment_Start_Time=datetime.datetime(2022, 3, 31, 1, 49, 20), Segment_End_Time=datetime.datetime(2022, 3, 31, 1, 50, 31), Start_LAT=32.70988, Start_LON=-117.23449, End_LAT=32.70989, End_LON=-117.2345, Elapsed_Seconds=71, Distance_KM=0.0014532047550932313, Calculated_Speed_Knots=0.0397859726700912, Is_Speed_Outlier=0, Valid_Distance_KM=0.0014532047550932313, Valid_Elapsed_Seconds=71)
+Row(MMSI='122292919', Segment_Start_Time=datetime.datetime(2022, 3, 31, 1, 50, 31), Segment_End_Time=datetime.datetime(2022, 3, 31, 1, 51, 40), Start_LAT=32.70989, Start_LON=-117.2345, End_LAT=32.7099, End_LON=-117.23452, Elapsed_Seconds=69, Distance_KM=0.0021766768116814983, Calculated_Speed_Knots=0.06132059756826457, Is_Speed_Outlier=0, Valid_Distance_KM=0.0021766768116814983, Valid_Elapsed_Seconds=69)
+Row(MMSI='122292919', Segment_Start_Time=datetime.datetime(2022, 3, 31, 1, 51, 40), Segment_End_Time=datetime.datetime(2022, 3, 31, 1, 52, 49), Start_LAT=32.7099, Start_LON=-117.23452, End_LAT=32.7099, End_LON=-117.23451, Elapsed_Seconds=69, Distance_KM=0.0009356134847257318, Calculated_Speed_Knots=0.026357784338221387, Is_Speed_Outlier=0, Valid_Distance_KM=0.0009356134847257318, Valid_Elapsed_Seconds=69)
+Row(MMSI='122292919', Segment_Start_Time=datetime.datetime(2022, 3, 31, 1, 52, 49), Segment_End_Time=datetime.datetime(2022, 3, 31, 1, 53, 59), Start_LAT=32.7099, Start_LON=-117.23451, End_LAT=32.70989, End_LON=-117.23449, Elapsed_Seconds=70, Distance_KM=0.0021766768116814983, Calculated_Speed_Knots=0.06044458903157508, Is_Speed_Outlier=0, Valid_Distance_KM=0.0021766768116814983, Valid_Elapsed_Seconds=70)
+Row(MMSI='122292919', Segment_Start_Time=datetime.datetime(2022, 3, 31, 1, 53, 59), Segment_End_Time=datetime.datetime(2022, 3, 31, 1, 55), Start_LAT=32.70989, Start_LON=-117.23449, End_LAT=32.70988, End_LON=-117.23448, Elapsed_Seconds=61, Distance_KM=0.0014532047550932313, Calculated_Speed_Knots=0.046308263271745496, Is_Speed_Outlier=0, Valid_Distance_KM=0.0014532047550932313, Valid_Elapsed_Seconds=61)
+Required column null counts: {'MMSI': 0, 'Segment_Start_Time': 0, 'Segment_End_Time': 0, 'Distance_KM': 0, 'Calculated_Speed_Knots': 0}
+Negative distances: 0
+Invalid time intervals: 0
+Speed outlier segments: 2253
+
+========== VESSEL ROUTE SUMMARY ==========
+Total records: 15831
+Schema:
+root
+ |-- MMSI: string (nullable = true)
+ |-- AIS_Observations: long (nullable = true)
+ |-- First_Observation_Time: timestamp (nullable = true)
+ |-- Last_Observation_Time: timestamp (nullable = true)
+ |-- First_LAT: double (nullable = true)
+ |-- First_LON: double (nullable = true)
+ |-- Last_LAT: double (nullable = true)
+ |-- Last_LON: double (nullable = true)
+ |-- Average_Reported_Speed_Knots: double (nullable = true)
+ |-- Observation_Duration_Hours: double (nullable = true)
+ |-- Total_Segments: long (nullable = true)
+ |-- Outlier_Segments: long (nullable = true)
+ |-- Valid_Segments: long (nullable = true)
+ |-- Total_Observed_Distance_KM: double (nullable = true)
+ |-- Valid_Movement_Seconds: long (nullable = true)
+ |-- Average_Segment_Speed_Knots: double (nullable = true)
+ |-- Maximum_Segment_Speed_Knots: double (nullable = true)
+ |-- First_Segment_Time: timestamp (nullable = true)
+ |-- Last_Segment_Time: timestamp (nullable = true)
+ |-- Valid_Movement_Hours: double (nullable = true)
+
+Row(MMSI='123456789', AIS_Observations=1, First_Observation_Time=datetime.datetime(2022, 3, 31, 2, 50, 45), Last_Observation_Time=datetime.datetime(2022, 3, 31, 2, 50, 45), First_LAT=31.71935, First_LON=-116.90836, Last_LAT=31.71935, Last_LON=-116.90836, Average_Reported_Speed_Knots=1.2, Observation_Duration_Hours=0.0, Total_Segments=0, Outlier_Segments=0, Valid_Segments=0, Total_Observed_Distance_KM=0.0, Valid_Movement_Seconds=0, Average_Segment_Speed_Knots=None, Maximum_Segment_Speed_Knots=None, First_Segment_Time=None, Last_Segment_Time=None, Valid_Movement_Hours=0.0)
+Row(MMSI='205847610', AIS_Observations=106, First_Observation_Time=datetime.datetime(2022, 3, 31, 0, 5, 1), Last_Observation_Time=datetime.datetime(2022, 3, 31, 21, 6, 10), First_LAT=18.31888, First_LON=-64.62045, Last_LAT=18.32121, Last_LON=-64.62463, Average_Reported_Speed_Knots=0.418867924528302, Observation_Duration_Hours=21.019166666666667, Total_Segments=105, Outlier_Segments=0, Valid_Segments=105, Total_Observed_Distance_KM=1.0851613335937162, Valid_Movement_Seconds=75669, Average_Segment_Speed_Knots=0.0845154066095371, Maximum_Segment_Speed_Knots=5.022556010372679, First_Segment_Time=datetime.datetime(2022, 3, 31, 0, 5, 1), Last_Segment_Time=datetime.datetime(2022, 3, 31, 21, 6, 10), Valid_Movement_Hours=21.019166666666667)
+Row(MMSI='209289000', AIS_Observations=98, First_Observation_Time=datetime.datetime(2022, 3, 31, 1, 46, 52), Last_Observation_Time=datetime.datetime(2022, 3, 31, 23, 59, 4), First_LAT=22.45353, First_LON=-97.74728, Last_LAT=22.45224, Last_LON=-97.74644, Average_Reported_Speed_Knots=0.37244897959183704, Observation_Duration_Hours=22.203333333333333, Total_Segments=97, Outlier_Segments=0, Valid_Segments=97, Total_Observed_Distance_KM=1.4508332283751117, Valid_Movement_Seconds=79932, Average_Segment_Speed_Knots=0.08362903222542983, Maximum_Segment_Speed_Knots=0.3020427975062593, First_Segment_Time=datetime.datetime(2022, 3, 31, 1, 46, 52), Last_Segment_Time=datetime.datetime(2022, 3, 31, 23, 59, 4), Valid_Movement_Hours=22.203333333333333)
+Row(MMSI='209504000', AIS_Observations=3, First_Observation_Time=datetime.datetime(2022, 3, 31, 1, 44, 59), Last_Observation_Time=datetime.datetime(2022, 3, 31, 1, 54), First_LAT=22.48117, First_LON=-97.88583, Last_LAT=22.48117, Last_LON=-97.88583, Average_Reported_Speed_Knots=0.0, Observation_Duration_Hours=0.1502777777777778, Total_Segments=2, Outlier_Segments=0, Valid_Segments=2, Total_Observed_Distance_KM=0.0, Valid_Movement_Seconds=541, Average_Segment_Speed_Knots=0.0, Maximum_Segment_Speed_Knots=0.0, First_Segment_Time=datetime.datetime(2022, 3, 31, 1, 44, 59), Last_Segment_Time=datetime.datetime(2022, 3, 31, 1, 54), Valid_Movement_Hours=0.1502777777777778)
+Row(MMSI='209798000', AIS_Observations=343, First_Observation_Time=datetime.datetime(2022, 3, 31, 0, 0, 55), Last_Observation_Time=datetime.datetime(2022, 3, 31, 23, 52, 6), First_LAT=49.29849, First_LON=-123.19043, Last_LAT=49.29907, Last_LON=-123.19054, Average_Reported_Speed_Knots=0.017201166180758003, Observation_Duration_Hours=23.853055555555557, Total_Segments=342, Outlier_Segments=0, Valid_Segments=342, Total_Observed_Distance_KM=3.0137357256645583, Valid_Movement_Seconds=85871, Average_Segment_Speed_Knots=0.07404723858624106, Maximum_Segment_Speed_Knots=0.45709505497595904, First_Segment_Time=datetime.datetime(2022, 3, 31, 0, 0, 55), Last_Segment_Time=datetime.datetime(2022, 3, 31, 23, 52, 6), Valid_Movement_Hours=23.853055555555557)
+Row(MMSI='209862000', AIS_Observations=106, First_Observation_Time=datetime.datetime(2022, 3, 31, 0, 0, 4), Last_Observation_Time=datetime.datetime(2022, 3, 31, 5, 23, 16), First_LAT=26.27044, First_LON=-79.52642, Last_LAT=27.47095, Last_LON=-79.2019, Average_Reported_Speed_Knots=14.214150943396238, Observation_Duration_Hours=5.386666666666667, Total_Segments=105, Outlier_Segments=0, Valid_Segments=105, Total_Observed_Distance_KM=138.5271898240518, Valid_Movement_Seconds=19392, Average_Segment_Speed_Knots=14.310859693477036, Maximum_Segment_Speed_Knots=15.950908632007046, First_Segment_Time=datetime.datetime(2022, 3, 31, 0, 0, 4), Last_Segment_Time=datetime.datetime(2022, 3, 31, 5, 23, 16), Valid_Movement_Hours=5.386666666666667)
+Row(MMSI='209888000', AIS_Observations=805, First_Observation_Time=datetime.datetime(2022, 3, 31, 0, 26, 51), Last_Observation_Time=datetime.datetime(2022, 3, 31, 23, 59, 23), First_LAT=44.37198, First_LON=-126.39506, Last_LAT=39.93609, Last_LON=-126.12733, Average_Reported_Speed_Knots=11.276894409937915, Observation_Duration_Hours=23.54222222222222, Total_Segments=804, Outlier_Segments=0, Valid_Segments=804, Total_Observed_Distance_KM=494.4920049148157, Valid_Movement_Seconds=84752, Average_Segment_Speed_Knots=11.321976711841577, Maximum_Segment_Speed_Knots=12.25716418765061, First_Segment_Time=datetime.datetime(2022, 3, 31, 0, 26, 51), Last_Segment_Time=datetime.datetime(2022, 3, 31, 23, 59, 23), Valid_Movement_Hours=23.54222222222222)
+Row(MMSI='210217000', AIS_Observations=3, First_Observation_Time=datetime.datetime(2022, 3, 31, 0, 11, 39), Last_Observation_Time=datetime.datetime(2022, 3, 31, 4, 26, 30), First_LAT=18.32547, First_LON=-69.56178, Last_LAT=18.28973, Last_LON=-69.57902, Average_Reported_Speed_Knots=0.5333333333333333, Observation_Duration_Hours=4.2475, Total_Segments=2, Outlier_Segments=0, Valid_Segments=2, Total_Observed_Distance_KM=4.393551817604017, Valid_Movement_Seconds=15291, Average_Segment_Speed_Knots=0.5354382306190115, Maximum_Segment_Speed_Knots=0.6188689842249372, First_Segment_Time=datetime.datetime(2022, 3, 31, 0, 11, 39), Last_Segment_Time=datetime.datetime(2022, 3, 31, 4, 26, 30), Valid_Movement_Hours=4.2475)
+Row(MMSI='211256150', AIS_Observations=2, First_Observation_Time=datetime.datetime(2022, 3, 31, 20, 11, 29), Last_Observation_Time=datetime.datetime(2022, 3, 31, 20, 26, 39), First_LAT=37.10967, First_LON=-130.26883, Last_LAT=37.10717, Last_LON=-130.26833, Average_Reported_Speed_Knots=0.65, Observation_Duration_Hours=0.25277777777777777, Total_Segments=1, Outlier_Segments=0, Valid_Segments=1, Total_Observed_Distance_KM=0.28150110085102314, Valid_Movement_Seconds=910, Average_Segment_Speed_Knots=0.6013124884672841, Maximum_Segment_Speed_Knots=0.6013124884672841, First_Segment_Time=datetime.datetime(2022, 3, 31, 20, 11, 29), Last_Segment_Time=datetime.datetime(2022, 3, 31, 20, 26, 39), Valid_Movement_Hours=0.25277777777777777)
+Row(MMSI='211705870', AIS_Observations=422, First_Observation_Time=datetime.datetime(2022, 3, 31, 0, 1, 11), Last_Observation_Time=datetime.datetime(2022, 3, 31, 23, 58, 11), First_LAT=27.93833, First_LON=-82.45561, Last_LAT=27.93835, Last_LON=-82.45562, Average_Reported_Speed_Knots=0.03957345971563975, Observation_Duration_Hours=23.95, Total_Segments=421, Outlier_Segments=0, Valid_Segments=421, Total_Observed_Distance_KM=0.5068949291915963, Valid_Movement_Seconds=86220, Average_Segment_Speed_Knots=0.012453090573138996, Maximum_Segment_Speed_Knots=0.03776362884021821, First_Segment_Time=datetime.datetime(2022, 3, 31, 0, 1, 11), Last_Segment_Time=datetime.datetime(2022, 3, 31, 23, 58, 11), Valid_Movement_Hours=23.95)
+Required column null counts: {'MMSI': 0, 'AIS_Observations': 0, 'Total_Observed_Distance_KM': 0}
+Negative vessel distances: 0
+
+========== ROUTE REGIONAL ACTIVITY ==========
+Total records: 75
+Schema:
+root
+ |-- Latitude_Region_Start: long (nullable = true)
+ |-- Longitude_Region_Start: long (nullable = true)
+ |-- Route_Segments: long (nullable = true)
+ |-- Total_Distance_KM: double (nullable = true)
+ |-- Unique_Vessels: long (nullable = true)
+ |-- Average_Speed_Knots: double (nullable = true)
+ |-- Maximum_Speed_Knots: double (nullable = true)
+
+Row(Latitude_Region_Start=40, Longitude_Region_Start=-85, Route_Segments=101124, Total_Distance_KM=5720.380315860823, Unique_Vessels=162, Average_Speed_Knots=1.4203146573425673, Maximum_Speed_Knots=22.433177858232877)
+Row(Latitude_Region_Start=25, Longitude_Region_Start=-95, Route_Segments=1142505, Total_Distance_KM=111928.50509180842, Unique_Vessels=1995, Average_Speed_Knots=2.2371460531194582, Maximum_Speed_Knots=57.94640206969356)
+Row(Latitude_Region_Start=30, Longitude_Region_Start=-95, Route_Segments=481317, Total_Distance_KM=36517.252156729795, Unique_Vessels=747, Average_Speed_Knots=1.6358911451593896, Maximum_Speed_Knots=54.73173950690217)
+Row(Latitude_Region_Start=35, Longitude_Region_Start=-95, Route_Segments=168051, Total_Distance_KM=8992.54196505025, Unique_Vessels=262, Average_Speed_Knots=1.2650501801389364, Maximum_Speed_Knots=33.00756184900459)
+Row(Latitude_Region_Start=20, Longitude_Region_Start=-160, Route_Segments=58808, Total_Distance_KM=4481.708168422175, Unique_Vessels=139, Average_Speed_Knots=1.703800661523759, Maximum_Speed_Knots=33.85866821093434)
+Row(Latitude_Region_Start=45, Longitude_Region_Start=-90, Route_Segments=9031, Total_Distance_KM=872.6764253489982, Unique_Vessels=20, Average_Speed_Knots=2.29379757098041, Maximum_Speed_Knots=20.881933914169963)
+Row(Latitude_Region_Start=20, Longitude_Region_Start=-65, Route_Segments=160, Total_Distance_KM=328.4647572817485, Unique_Vessels=6, Average_Speed_Knots=16.139811728948875, Maximum_Speed_Knots=19.79400364212519)
+Row(Latitude_Region_Start=15, Longitude_Region_Start=-95, Route_Segments=153, Total_Distance_KM=65.92769431569366, Unique_Vessels=10, Average_Speed_Knots=8.425541634854481, Maximum_Speed_Knots=17.375638532600473)
+Row(Latitude_Region_Start=40, Longitude_Region_Start=-90, Route_Segments=57869, Total_Distance_KM=3427.2141286300425, Unique_Vessels=136, Average_Speed_Knots=1.1213477961929674, Maximum_Speed_Knots=26.0947159154352)
+Row(Latitude_Region_Start=45, Longitude_Region_Start=-120, Route_Segments=1229, Total_Distance_KM=509.5180320767823, Unique_Vessels=7, Average_Speed_Knots=2.7693108517924583, Maximum_Speed_Knots=10.991738838523707)
+Required column null counts: {'Latitude_Region_Start': 0, 'Longitude_Region_Start': 0, 'Route_Segments': 0, 'Total_Distance_KM': 0, 'Unique_Vessels': 0}
+Negative regional distances: 0
+
+========== FINAL VALIDATION ==========
+ALL THREE ROUTE ANALYTICS DATASETS VALIDATED SUCCESSFULLY!
